@@ -1,4 +1,4 @@
-## Add DB schema image
+[[wiki/database_schema.png]]
 
 ## One table for users:
 
