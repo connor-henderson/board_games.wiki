@@ -25,7 +25,7 @@
 | user_id        | integer   | not null, foreign key |
 | {game_name}_id | integer   | not null, foreign key |
 
-* `{game_name}` contains the name of each game
+* `{game_name}` is the name of each game
 * `userId` references `users` table
 * `{game_name}_id` references `{game_name}` table
 
