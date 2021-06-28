@@ -13,11 +13,10 @@
 | created_at     | datetime      | not null                  |
 | updated_at     | datetime      | not null                  |
 
+¬
 
 ### Mapping table for each game:
-¬
-.
-.
+
 ## `users_{game_name}`
 
 | column name    | data type | details               |
@@ -30,6 +29,7 @@
 * `userId` references `users` table
 * `{game_name}_id` references `{game_name}` table
 
+¬
 
 ### Mapping table for each game:
 
