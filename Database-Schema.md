@@ -17,7 +17,7 @@
 
 ### Mapping table for each game:
 
-## `users_{game_name}`
+# `users_{game_name}`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -33,7 +33,7 @@
 
 ### Table for each game:
 
-## `{game_name}`
+# `{game_name}`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
