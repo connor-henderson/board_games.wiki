@@ -31,7 +31,7 @@
 
 ¬
 
-### Mapping table for each game:
+### Table for each game:
 
 ## `{game_name}`
 
