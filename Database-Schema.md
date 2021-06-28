@@ -1,6 +1,6 @@
 ## Add DB schema image
 
-# One table for users:
+## One table for users:
 
 ### `users`
 
@@ -15,7 +15,7 @@
 
 ¬
 
-# Mapping table for each game:
+## Mapping table for each game:
 
 ### `users_{game_name}`
 
@@ -31,7 +31,7 @@
 
 ¬
 
-# Table for each game:
+## Table for each game:
 
 ### `{game_name}`
 
