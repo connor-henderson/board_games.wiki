@@ -25,5 +25,5 @@
 ## Leaderboards
 * Retrieve the top 10 scores for all games
     * GET `/api/leaderboards`
-* Retrieve all scores for a game
+* Retrieve all scores for one game
     * GET `/api/leaderboards/<game_name>`
