@@ -1,5 +1,5 @@
 ## Authentication
-* Determine if a user is authenticated
+* Determines if a user is authenticated
     * GET `/api/auth/`
 * Logs a user in
     * POST `/api/auth/login`
@@ -11,19 +11,19 @@
     * GET `/api/auth/unauthorized`
 
 ## Users
-* Retrieve all users
+* Retrieves all users
     * GET `/api/users/`
-* Retrieve an individual user
+* Retrieves an individual user
     * GET `/api/users/<int:userId>`
 
 ## Games
-* Retrieve and update a user's game scores
+* Retrieves and update a user's game scores
     * GET `/api/users/<int:userId>/games/<game_name>`
     * PATCH `/api/users/<int:userId>/games/<game_name>`
     * DELETE `/api/users/<int:userId>/games/<game_name>`
 
 ## Leaderboards
-* Retrieve the top 10 scores for all games
+* Retrieves the top 10 scores for all games
     * GET `/api/leaderboards`
-* Retrieve all scores for one game
+* Retrieves all scores for one game
     * GET `/api/leaderboards/<game_name>`
