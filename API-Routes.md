@@ -17,7 +17,7 @@
     * GET `/api/users/<int:userId>`
 
 ## Games
-* Retrieves and update a user's game scores
+* Retrieves and updates a user's game scores
     * GET `/api/users/<int:userId>/games/<game_name>`
     * PATCH `/api/users/<int:userId>/games/<game_name>`
     * DELETE `/api/users/<int:userId>/games/<game_name>`
