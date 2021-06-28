@@ -16,6 +16,8 @@
 
 ### Mapping table for each game:
 ¬
+.
+.
 ## `users_{game_name}`
 
 | column name    | data type | details               |
