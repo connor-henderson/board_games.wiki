@@ -1,8 +1,8 @@
 ## Add DB schema image
 
-## One table for users:
+# One table for users:
 
-# `users`
+### `users`
 
 | column name    | data type     | details                   |
 |----------------|---------------|---------------------------|
@@ -15,9 +15,9 @@
 
 ¬
 
-### Mapping table for each game:
+# Mapping table for each game:
 
-# `users_{game_name}`
+### `users_{game_name}`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -31,9 +31,9 @@
 
 ¬
 
-### Table for each game:
+# Table for each game:
 
-# `{game_name}`
+### `{game_name}`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
