@@ -1,8 +1,8 @@
 ## Add DB schema image
 
-### One table for users
+## One table for users:
 
-## `users`
+# `users`
 
 | column name    | data type     | details                   |
 |----------------|---------------|---------------------------|
@@ -14,7 +14,7 @@
 | updated_at     | datetime      | not null                  |
 
 
-### Mapping table for each game
+### Mapping table for each game:
 
 ## `users_{game_name}`
 
@@ -29,7 +29,7 @@
 * `{game_name}_id` references `{game_name}` table
 
 
-### Mapping table for each game
+### Mapping table for each game:
 
 ## `{game_name}`
 
@@ -39,4 +39,3 @@
 | score         | integer   | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
-
