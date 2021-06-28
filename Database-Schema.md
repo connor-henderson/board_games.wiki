@@ -1,4 +1,4 @@
-[!(wiki/database_schema.png)]
+![database_schema](https://user-images.githubusercontent.com/78612354/123712277-00ed7280-d840-11eb-843d-f8dd06a14aa4.png)
 
 ## One table for users:
 
