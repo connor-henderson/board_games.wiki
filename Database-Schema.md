@@ -1,4 +1,4 @@
-[![wiki/database_schema.png]]
+[!(wiki/database_schema.png)]
 
 ## One table for users:
 
