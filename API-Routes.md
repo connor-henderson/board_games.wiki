@@ -18,9 +18,9 @@
 
 ### Games
 * Retrieves and updates a user's game scores
-    * GET `/api/users/<int:userId>/games/<game_name>`
-    * PATCH `/api/users/<int:userId>/games/<game_name>`
-    * DELETE `/api/users/<int:userId>/games/<game_name>`
+    * GET `/api/users/<int:userId>/games/<game_scores>`
+    * PATCH `/api/users/<int:userId>/games/<game_scores>`
+    * DELETE `/api/users/<int:userId>/games/<game_scores>`
 
 ## Leaderboards
 * Retrieves the top 10 scores for all games
